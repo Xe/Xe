@@ -6,6 +6,8 @@ You've probably seen [my blog](https://xeiaso.net/blog) on the front page of the
 
 Please call me (order of preference): [They/them](http://pronouns.within.lgbt/they) or [She/her](http://pronouns.within.lgbt/she) please.
 
+[![@Xe's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=Xe&theme=0)](https://git-wrapped.com/2026/Xe)
+
 ## Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=Xe/site,Xe/x,Xe/when-then-zen,Xe/xess&type=Timeline)](https://star-history.com/#Xe/site&Xe/waifud&Xe/x&Xe/when-then-zen&Xe/xess&TecharoHQ/anubis&Timeline)
